@@ -6,7 +6,7 @@ A selection of discussions, experiments, projects and shared learning from the R
 
 ## Issues
 
-- **[Issue 004 — 3 December 2026](Resonant-Weekly-005-2026-12-10.md)**
+- **[Issue 005 — 10 December 2026](Resonant-Weekly-005-2026-12-10.md)**
 - **[Issue 004 — 3 December 2026](Resonant-Weekly-004-2026-12-03.md)**
 - **[Issue 003 — 26 November 2026](Resonant-Weekly-003-2026-11-26.md)**
 - **[Issue 002 — 19 November 2026](Resonant-Weekly-002-2026-11-19.md)**
